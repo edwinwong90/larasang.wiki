@@ -31,3 +31,4 @@ Edit your app/Providers/RouteServiceProvider.php
         parent::boot();
     }
 
+And that's it, you are good to go :)

@@ -10,7 +10,7 @@ You must then modify your composer.json file and run composer update to include 
 ## Laravel
 Artisan command
 
-    php artisan vendor:publish --provider="Edwinwong90\Larasang\LarasangServiceProvider"
+    php artisan vendor:publish --provider="Larasang\LarasangServiceProvider"
 
 Edit your config/app.php in the array providers, add in these 3 lines of services
 

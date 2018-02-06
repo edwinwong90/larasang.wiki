@@ -1,1 +1,0 @@
-[Installation](https://github.com/edwinwong90/larasang/wiki/Installation)

@@ -9,9 +9,10 @@ Modify your composer.json file and run composer update to include the latest ver
     }
 
 ## Laravel
-Artisan command
+Run this Artisan command, this will generate a config file into config/larasang.php 
 
     php artisan vendor:publish --provider="Larasang\LarasangServiceProvider"
+
 
 Edit your config/app.php in the array providers, add in these 3 lines of services
 

@@ -4,9 +4,7 @@ To install this package you will need:
 
 Modify your composer.json file and run composer update to include the latest version of the package in your project.
 
-    "require": {
-        "edwinwong90/larasang": "dev-master"
-    }
+    composer require edwinwong90/larasang
 
 ## Laravel
 Run this Artisan command, this will generate a config file into config/larasang.php 
